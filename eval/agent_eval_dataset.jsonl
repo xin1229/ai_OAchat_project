@@ -1,0 +1,7 @@
+{"id": "oa-1", "category": "oa", "question": "查询 jack 的基本信息", "expect_keywords": ["jack"], "expect_tool": "get_user_info"}
+{"id": "oa-2", "category": "oa", "question": "jack 是哪个部门的？", "expect_keywords": ["部门"], "expect_tool": "get_user_department"}
+{"id": "oa-3", "category": "oa", "question": "请问员工 rose 的联系方式是什么", "expect_keywords": ["rose"], "expect_tool": "get_user_info"}
+{"id": "rag-1", "category": "rag", "question": "公司的请假流程是怎样的？", "expect_keywords": ["请假"], "expect_tool": "search_handbook"}
+{"id": "rag-2", "category": "rag", "question": "报销需要哪些材料？", "expect_keywords": ["报销"], "expect_tool": "search_handbook"}
+{"id": "mixed-1", "category": "mixed", "question": "jack 在哪个部门，他们部门的考勤制度是什么？", "expect_keywords": ["部门", "考勤"], "expect_tool": "get_user_department"}
+{"id": "general-1", "category": "general", "question": "你好，你能做什么？", "expect_keywords": [], "expect_tool": ""}
