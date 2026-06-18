@@ -10,7 +10,6 @@ from app.api.data_analysis_router import data_analysis_router
 from app.api.employee_routers import employee_router
 from app.api.rag_routers import rag_router
 from app.api.rag_upload_router import rag_upload_router
-from app.api.voice_routers import voice_router
 from app.db import models  # noqa: F401 - import models so SQLModel metadata is populated
 from app.db.database import create_db_and_tables
 # chat_router(AI 聊天接口)、employee_router(员工信息查询接口)、department_router(部门信息查询接口)，
@@ -38,4 +37,3 @@ app.include_router(employee_router)
 app.include_router(department_router)
 app.include_router(rag_router)
 app.include_router(rag_upload_router)
-app.include_router(voice_router)

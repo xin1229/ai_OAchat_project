@@ -1,4 +1,4 @@
-"""Shared conversation orchestration for text and voice entrypoints."""
+"""Shared conversation orchestration for the chat entrypoint."""
 
 from __future__ import annotations
 

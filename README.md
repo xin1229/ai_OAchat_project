@@ -7,7 +7,6 @@ AI ChatKit Project 是一个基于 FastAPI、LangGraph、LangChain、Chroma 和�
 - 文档上传、解析、向量化入库
 - 分层任务路由（规则初筛 + LLM 精判）
 - 多 Agent 协作与 Supervisor 调度
-- 语音转写、语音合成、语音问答接口
 - Streamlit RAG 问答演示页面
 - RAG 检索测评集
 
@@ -27,15 +26,13 @@ AI ChatKit Project 是一个基于 FastAPI、LangGraph、LangChain、Chroma 和�
 │   │   ├── rag_routers.py         # 文本入库接口
 │   │   ├── rag_upload_router.py   # 文件上传入库接口
 │   │   ├── employee_routers.py    # 员工接口
-│   │   ├── department_routers.py  # 部门接口
-│   │   └── voice_routers.py       # 语音接口
+│   │   └── department_routers.py  # 部门接口
 │   ├── core/
 │   │   └── config.py              # 项目配置与环境变量读取
 │   ├── db/                        # 数据库连接、模型、Repository
 │   ├── services/
 │   │   └── conversation_service.py # 对话编排、调用路由分派 Agent
 │   ├── utils/                     # 聊天消息转换等工具
-│   ├── voice/                     # ASR/TTS 服务封装
 │   ├── main.py                    # FastAPI 应用入口
 │   └── run_sever.py               # 本地启动入口
 ├── chroma_data/                   # Chroma 本地持久化向量数据
@@ -168,30 +165,6 @@ app/ai/agent/simple_agents.py   # oa-agent / rag-agent / general-agent
 app/ai/agent/oa_assistant.py
 app/ai/agent/multi_agent.py
 app/ai/agent/collaborative_agent.py
-```
-
-### 5. 语音能力
-
-语音接口包括：
-
-```text
-POST /voice/transcribe
-POST /voice/speak
-POST /voice/chat
-```
-
-ASR/TTS 当前通过 OpenAI 兼容接口调用：
-
-- `app/voice/asr_service.py`
-- `app/voice/tts_service.py`
-
-需要配置：
-
-```text
-OPENAI_API_KEY
-OPENAI_BASE_URL
-VOICE_ASR_MODEL
-VOICE_TTS_MODEL
 ```
 
 ## 配置项

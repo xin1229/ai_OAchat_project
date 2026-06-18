@@ -19,7 +19,6 @@
 - Agent 调度层
 - RAG 知识库
 - 数据库访问层
-- 语音能力
 - 测评数据
 - 前端演示 UI
 
@@ -159,7 +158,6 @@ app/main.py
 /employee
 /department
 /rag
-/voice
 ```
 
 启动入口：
@@ -290,21 +288,6 @@ DB_POOL_SIZE
 DB_MAX_OVERFLOW
 DB_POOL_RECYCLE
 DB_POOL_PRE_PING
-```
-
-### 语音服务
-
-```text
-app/voice/asr_service.py
-app/voice/tts_service.py
-app/api/voice_routers.py
-```
-
-语音能力依赖 OpenAI 兼容 API：
-
-```text
-/audio/transcriptions
-/chat/completions with audio output
 ```
 
 ## RAG 测评说明
@@ -483,7 +466,7 @@ DELETE /rag/clear-docs
 ## 推荐开发流程
 
 ```text
-1. 明确本次修改影响范围：RAG、Agent、API、DB、Voice、UI
+1. 明确本次修改影响范围：RAG、Agent、API、DB、UI
 2. 阅读对应模块代码
 3. 小切口实现，保留 fallback
 4. 运行 py_compile 或对应测试

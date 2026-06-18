@@ -71,11 +71,6 @@ class Settings(BaseSettings):
 
 
     EMBEDDING_MODEL: str = "bge-m3"  # 与 Ollama 模型名一致
-    VOICE_ASR_MODEL: str = "gpt-4o-mini-transcribe"
-    VOICE_ASR_LANGUAGE: str | None = None
-    VOICE_TTS_MODEL: str = "gpt-4o-mini-tts"
-    VOICE_TTS_VOICE: str = "alloy"
-    VOICE_TTS_FORMAT: str = "mp3"
 
     CHROMA_PATH: str = "./chroma_data"  # 向量数据本地存储路径
 
